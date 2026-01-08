@@ -1,0 +1,75 @@
+name: clirnar
+description: A two-sided cleaning marketplace connecting clients with cleaners
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_messaging: ^15.1.3
+  firebase_storage: ^12.3.4
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # UI
+  material_design_icons_flutter: ^7.0.7296
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+
+  # Location (keeping geolocator for getting user's current location)
+  geolocator: ^10.1.0
+
+  # Payments
+  flutter_stripe: ^10.1.1
+
+  # Utilities
+  uuid: ^4.2.2
+  go_router: ^12.1.3
+  flutter_dotenv: ^5.1.0
+  shared_preferences: ^2.2.2
+  intl: any  # Using version from flutter_localizations
+
+  # HTTP & APIs
+  http: ^1.1.2
+  dio: ^5.4.0
+
+  # Image handling
+  image_picker: ^1.0.5
+
+  # Notifications
+  flutter_local_notifications: ^17.1.2
+
+  # Date/Time
+  table_calendar: ^3.0.9
+
+  # Loading & Progress
+  loading_animation_widget: ^1.2.0+4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  riverpod_generator: ^2.3.9
+  build_runner: ^2.4.7
+  custom_lint: ^0.5.7
+  riverpod_lint: ^2.3.7
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - .env
